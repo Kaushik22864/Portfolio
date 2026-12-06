@@ -2,16 +2,30 @@ import React, { useEffect, useState } from 'react'
 
 
 function Header({onNavClick, active}){
+  const [menuOpen, setMenuOpen] = useState(false)
+  const handleNavClick = (e, id) => {
+    setMenuOpen(false)
+    onNavClick(e, id)
+  }
+
   return (
     <header className="site-header">
       <div className="wrap">
-        <a className="brand" href="#home" onClick={e=>onNavClick(e,'home')}>Kaushik Raj Joshi</a>
-        <nav className="nav">
+        <a className="brand" href="#home" onClick={e=>handleNavClick(e,'home')}>Kaushik Raj Joshi</a>
+        <nav className={"nav " + (menuOpen ? 'open' : '')}>
           {['home','about','skills','projects','experience','education','certificates','contact'].map(k=> (
-            <a key={k} href={'#'+k} onClick={e=>onNavClick(e,k)} className={active===k? 'active':''}>{k[0].toUpperCase()+k.slice(1)}</a>
+            <a key={k} href={'#'+k} onClick={e=>handleNavClick(e,k)} className={active===k? 'active':''}>{k[0].toUpperCase()+k.slice(1)}</a>
           ))}
         </nav>
-        <button className="nav-toggle" aria-expanded="false">☰</button>
+        <button
+          className="nav-toggle"
+          type="button"
+          aria-expanded={menuOpen}
+          aria-label="Toggle navigation"
+          onClick={()=>setMenuOpen(open=>!open)}
+        >
+          {menuOpen ? '×' : '☰'}
+        </button>
       </div>
     </header>
   )
