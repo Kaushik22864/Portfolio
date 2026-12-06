@@ -69,7 +69,7 @@ export default function App(){
         <section id="home" className="hero">
           <div className="wrap hero-inner">
             <div className="hero-text">
-              <h1>Hi, I'm Kaushik — a Computer Science undergraduate building reliable, usable software</h1>
+              <h1>Hi, I'm Kaushik - a Computer Science undergraduate building reliable, usable software</h1>
               <p className="lead">I create thoughtful front-ends and testable back-ends, write clear docs, and help make software more reliable through practical QA and careful review.</p>
               <p className="cta-row">
                 <a className="btn" href="#projects" onClick={e=>scrollTo(e,'projects')}>View projects</a>
@@ -84,7 +84,7 @@ export default function App(){
               <hr />
               <h3>Quick facts</h3>
               <ul>
-                <li>BSc Computer Science (Hons.) — IIMS College</li>
+                <li>BSc Computer Science (Hons.) - IIMS College</li>
                 <li>Languages: Python, Java, JavaScript, PHP</li>
                 <li>QA tools: Postman, Figma, MS Excel</li>
                 <li>Data & databases: Tableau, MongoDB, MySQL</li>
@@ -136,42 +136,42 @@ export default function App(){
             <h2>Projects</h2>
             <div className="projects">
               <article className="project">
-                <h3>VeggieScan — AI Veggie Disease Detector & Market Tracker</h3>
+                <h3>VeggieScan - AI Veggie Disease Detector & Market Tracker</h3>
                 <p>Hackathon AI web application that detects vegetable diseases from uploaded images and shows real-time market price information for vegetables in Nepal. Owned the front-end design and implementation, including image upload flows, a bilingual English/Nepali UI, and a market price trends dashboard.</p>
                 <p className="meta">Tech: FastAPI, Python, HTML, CSS, JavaScript, MongoDB, Google Gemini (AI), Postman, Figma</p>
                 <p><a href="https://github.com/Kaushik22864/VeggieScan" target="_blank" rel="noopener noreferrer">Repository</a></p>
               </article>
 
               <article className="project">
-                <h3>PSE — SageCure Website Project</h3>
+                <h3>PSE - SageCure Website Project</h3>
                 <p>Web project demonstrating front-end and back-end fundamentals using HTML/CSS/SCSS and PHP. Identified and fixed a UI/visual consistency issue caused by incorrect objects being referenced across multiple pages.</p>
                 <p className="meta">Tech: HTML, CSS, SCSS, PHP</p>
                 <p><a href="https://github.com/Kaushik22864/PSE" target="_blank" rel="noopener noreferrer">Repository</a></p>
               </article>
 
               <article className="project">
-                <h3>AP — Nepal Tourism System</h3>
+                <h3>AP - Nepal Tourism System</h3>
                 <p>Java tourism management system for tourist and travel-guide booking, scheduling, and activity management, with visualizations for administrators. Resolved incorrect code references through tracing and updated calls to restore correct behavior.</p>
                 <p className="meta">Tech: Java</p>
                 <p><a href="https://github.com/Kaushik22864/AP" target="_blank" rel="noopener noreferrer">Repository</a></p>
               </article>
 
               <article className="project">
-                <h3>OptiScan — OCT Eye Disease Detector</h3>
+                <h3>OptiScan - OCT Eye Disease Detector</h3>
                 <p>Capstone AI web application that diagnoses diseases from uploaded OCT eye images and displays results and result graphs. Owned the front-end design and implementation, including image upload, an admin user-management dashboard, and a doctor disease-trend dashboard.</p>
                 <p className="meta">Tech: FastAPI, Python, MERN Stack, Postman, Figma</p>
                 <p><a href="https://github.com/Kaushik22864/CapstoneV2" target="_blank" rel="noopener noreferrer">Repository</a></p>
               </article>
 
               <article className="project">
-                <h3>Rainfall Dashboard — Nepal Monsoon Rainfall Analysis</h3>
+                <h3>Rainfall Dashboard - Nepal Monsoon Rainfall Analysis</h3>
                 <p>Interactive Tableau dashboard analysing CHIRPS satellite rainfall data for Nepal from January 2024 to September 2026 against the 1989–2018 average. Includes national KPI cards, province maps, district rankings, seasonal comparisons, monthly trends, and district drill-down.</p>
                 <p className="meta">Tech: Tableau (parameters, calculated fields, LOD expressions, maps)</p>
                 <p><a href="https://public.tableau.com/app/profile/kaushik.joshi1202/viz/0369834IndividualAssignment/RainfallDashboard" target="_blank" rel="noopener noreferrer">View on Tableau Public</a></p>
               </article>
 
               <article className="project">
-                <h3>Food Price Overview — Nepal Food Price Dashboards</h3>
+                <h3>Food Price Overview - Nepal Food Price Dashboards</h3>
                 <p>Four-dashboard Tableau project for Nepal food price data, covering records and markets, year-on-year change, commodity price rankings, categories, trends, monitoring alerts, and province/district comparisons.</p>
                 <p className="meta">Tech: Tableau (parameters, calculated fields, maps)</p>
                 <p><a href="https://public.tableau.com/app/profile/kaushik.joshi1202/viz/DV_GROUPW_Assignment/FoodPriceOverview" target="_blank" rel="noopener noreferrer">View on Tableau Public</a></p>
@@ -185,11 +185,11 @@ export default function App(){
             <h2>Experience</h2>
             <div className="timeline">
               <div className="item">
-                <h3>Freelance Video Script Writer — YouTube Content Creation</h3>
+                <h3>Freelance Video Script Writer - YouTube Content Creation</h3>
                 <p className="meta">May 2024 - December 2024 (Part-Time)</p>
                 <ul>
                   <li>Wrote clear, structured scripts for educational content, strengthening documentation and audience-focused communication.</li>
-                  <li>Reviewed scripts for logical flow, consistency and accuracy—building a QA-style review mindset.</li>
+                  <li>Reviewed scripts for logical flow, consistency and accuracy - building a QA-style review mindset.</li>
                 </ul>
               </div>
             </div>
@@ -200,9 +200,9 @@ export default function App(){
           <div className="wrap">
             <h2>Education</h2>
             <ul>
-              <li><strong>Bachelor of Computer Science (Hons.)</strong> — IIMS College (Affiliated with Taylor’s University), 2023 - Present</li>
-              <li><strong>+2 Science (Physics)</strong> — Uniglobe Secondary School, 2021-2023</li>
-              <li><strong>Secondary Education</strong> — Bhanubhakta Memorial School, 2011-2021</li>
+              <li><strong>Bachelor of Computer Science (Hons.)</strong> - IIMS College (Affiliated with Taylor’s University), 2023 - Present</li>
+              <li><strong>+2 Science (Physics)</strong> - Uniglobe Secondary School, 2021-2023</li>
+              <li><strong>Secondary Education</strong> - Bhanubhakta Memorial School, 2011-2021</li>
             </ul>
           </div>
         </Section>
@@ -211,7 +211,7 @@ export default function App(){
           <div className="wrap">
             <h2>Certificates</h2>
             <ul>
-              <li>MERN Stack Certification — Deerwalk Institute</li>
+              <li>MERN Stack Certification - Deerwalk Institute</li>
             </ul>
           </div>
         </Section>
@@ -229,7 +229,7 @@ export default function App(){
 
       <footer className="site-footer">
   <div className="wrap">
-    © {year} Kaushik Raj Joshi — Built with care • Designed for clarity
+    © {year} Kaushik Raj Joshi - Built with care • Designed for clarity
   </div>
 </footer>
     </div>

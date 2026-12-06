@@ -1,4 +1,4 @@
-# Kaushik Raj Joshi — Portfolio
+# Kaushik Raj Joshi - Portfolio
 
 This repository contains a React single-page portfolio (Vite + React).
 
@@ -23,10 +23,10 @@ npm run build
 ```
 
 Files:
-- `index.html` — Vite entry that mounts the React app
-- `src/` — React source files
-	- `main.jsx` — app entry
-	- `App.jsx` — main component and sections
-	- `index.css` — styles
+- `index.html` - Vite entry that mounts the React app
+- `src/` - React source files
+	- `main.jsx` - app entry
+	- `App.jsx` - main component and sections
+	- `index.css` - styles
 
 License: content belongs to Kaushik Raj Joshi.
