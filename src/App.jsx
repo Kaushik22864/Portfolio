@@ -153,12 +153,14 @@ export default function App(){
                 <h3>Rainfall Dashboard — Nepal Monsoon Rainfall Analysis</h3>
                 <p>Interactive Tableau dashboard analysing CHIRPS satellite rainfall data for Nepal from January 2024 to September 2026 against the 1989–2018 average. Includes national KPI cards, province maps, district rankings, seasonal comparisons, monthly trends, and district drill-down.</p>
                 <p className="meta">Tech: Tableau (parameters, calculated fields, LOD expressions, maps)</p>
+                <p><a href="https://public.tableau.com/app/profile/kaushik.joshi1202/viz/0369834IndividualAssignment/RainfallDashboard" target="_blank" rel="noopener noreferrer">View on Tableau Public</a></p>
               </article>
 
               <article className="project">
                 <h3>Food Price Overview — Nepal Food Price Dashboards</h3>
                 <p>Four-dashboard Tableau project for Nepal food price data, covering records and markets, year-on-year change, commodity price rankings, categories, trends, monitoring alerts, and province/district comparisons.</p>
                 <p className="meta">Tech: Tableau (parameters, calculated fields, maps)</p>
+                <p><a href="https://public.tableau.com/app/profile/kaushik.joshi1202/viz/DV_GROUPW_Assignment/FoodPriceOverview" target="_blank" rel="noopener noreferrer">View on Tableau Public</a></p>
               </article>
             </div>
           </div>
