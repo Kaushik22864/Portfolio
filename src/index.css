@@ -38,7 +38,7 @@ h2{margin-top:0;color:#eaf6ff}
 .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem;list-style:none;padding:0;margin:1rem 0 0}
 .skills-grid li{background:var(--glass);padding:.6rem;border-radius:8px;color:#d8eefc}
 
-.projects{display:grid;gap:1rem}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .project{background:linear-gradient(180deg,rgba(255,255,255,0.02), transparent);padding:1rem;border-radius:10px}
 .project h3{margin:0 0 .25rem}
 .meta{color:var(--muted);font-size:.9rem}
@@ -52,6 +52,7 @@ h2{margin-top:0;color:#eaf6ff}
 /* responsive */
 @media (max-width:900px){
   .hero-inner{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
   .nav{display:none}
   .nav-toggle{display:block;margin-left:auto}
 }

@@ -72,7 +72,8 @@ export default function App(){
               <ul>
                 <li>BSc Computer Science (Hons.) — IIMS College</li>
                 <li>Languages: Python, Java, JavaScript, PHP</li>
-                <li>Tools: Postman, Figma, MongoDB, MySQL</li>
+                <li>QA tools: Postman, Figma, MS Excel</li>
+                <li>Data & databases: Tableau, MongoDB, MySQL</li>
               </ul>
             </aside>
           </div>
@@ -81,9 +82,9 @@ export default function App(){
         <Section id="about">
           <div className="wrap">
             <h2>About</h2>
-            <p className="muted">I’m a Computer Science (Hons.) undergraduate with a strong focus on clear documentation, structured thinking, and practical software quality assurance. I enjoy turning fuzzy problems into well-documented, testable solutions and I’ve contributed to web and app projects across front-end design, implementation, and QA-style review.</p>
+            <p className="muted">I’m a Computer Science (Hons.) undergraduate with strong analytical, problem-solving, documentation, and communication skills. I have experience working across web and application projects and understanding the Software Development Life Cycle (SDLC). I enjoy turning complex requirements into clear, testable solutions.</p>
             <h3>Professional summary</h3>
-            <p>I bring analytical problem-solving and SDLC understanding from web/app projects, plus beginner hands-on QA fundamentals including exploratory testing, test case/checklist writing, bug reporting with steps to reproduce, and API testing using Postman. I'm motivated to grow in a QA fellowship and contribute to improving software reliability through practical testing and clear documentation.</p>
+            <p>I have foundational knowledge of Quality Assurance, including exploratory testing, test case and checklist preparation, bug reporting, and API testing using Postman. I am also interested in data analysis and motivated to develop skills in data interpretation, analysis, and reporting. Detail-oriented and eager to learn, I aim to contribute to software quality and data-driven decision-making through practical experience.</p>
           </div>
         </Section>
 
@@ -91,7 +92,27 @@ export default function App(){
           <div className="wrap">
             <h2>Skills</h2>
             <ul className="skills-grid">
-              {['Documentation & communication','Analytical problem-solving','Exploratory testing','Test case/checklist writing','Bug reporting (steps to reproduce)','API testing (Postman)','Figma (UI review)','Python (Intermediate)','Java (Intermediate)','JavaScript, PHP, HTML, CSS','MySQL, MongoDB (Basics)'].map(s=> <li key={s}>{s}</li>)}
+              {[
+                'Documentation & communication',
+                'Analytical problem-solving',
+                'Detail-oriented review',
+                'Software Development Life Cycle (SDLC)',
+                'Debugging & logical analysis',
+                'Exploratory testing',
+                'Test case & checklist writing',
+                'Simple test planning',
+                'Bug reporting (steps to reproduce)',
+                'API testing (Postman)',
+                'Figma (UI creation & review)',
+                'Python (Intermediate)',
+                'Java (Intermediate)',
+                'JavaScript (Basic)',
+                'PHP (Basic)',
+                'HTML & CSS',
+                'MySQL & MongoDB (Basics)',
+                'MS Excel',
+                'Tableau'
+              ].map(s=> <li key={s}>{s}</li>)}
             </ul>
           </div>
         </Section>
@@ -102,23 +123,42 @@ export default function App(){
             <div className="projects">
               <article className="project">
                 <h3>VeggieScan — AI Veggie Disease Detector & Market Tracker</h3>
-                <p>AI-powered web app that detects vegetable diseases from uploaded images and shows market price trends for Nepali vegetables. I owned the front-end design and implementation, including image upload flows and bilingual UI.</p>
-                <p className="meta">Tech: FastAPI, Python, HTML, CSS, JavaScript, MongoDB, Google Gemini, Postman, Figma</p>
-                <p><a href="https://github.com/Kaushik22864/VeggieScan" target="_blank">Repository</a></p>
+                <p>Hackathon AI web application that detects vegetable diseases from uploaded images and shows real-time market price information for vegetables in Nepal. Owned the front-end design and implementation, including image upload flows, a bilingual English/Nepali UI, and a market price trends dashboard.</p>
+                <p className="meta">Tech: FastAPI, Python, HTML, CSS, JavaScript, MongoDB, Google Gemini (AI), Postman, Figma</p>
+                <p><a href="https://github.com/Kaushik22864/VeggieScan" target="_blank" rel="noopener noreferrer">Repository</a></p>
               </article>
 
               <article className="project">
                 <h3>PSE — SageCure Website Project</h3>
-                <p>Web project demonstrating front-end and back-end fundamentals using HTML/CSS/SCSS and PHP. Fixed a UI/visual consistency issue by tracing incorrect object references across pages.</p>
-                <p className="meta">Tech: HTML, CSS, PHP</p>
-                <p><a href="https://github.com/Kaushik22864/PSE" target="_blank">Repository</a></p>
+                <p>Web project demonstrating front-end and back-end fundamentals using HTML/CSS/SCSS and PHP. Identified and fixed a UI/visual consistency issue caused by incorrect objects being referenced across multiple pages.</p>
+                <p className="meta">Tech: HTML, CSS, SCSS, PHP</p>
+                <p><a href="https://github.com/Kaushik22864/PSE" target="_blank" rel="noopener noreferrer">Repository</a></p>
               </article>
 
               <article className="project">
                 <h3>AP — Nepal Tourism System</h3>
-                <p>Tourism management system built with Java for booking, scheduling, and admin visualizations. I tracked down incorrect calls and updated references to restore correct behavior.</p>
+                <p>Java tourism management system for tourist and travel-guide booking, scheduling, and activity management, with visualizations for administrators. Resolved incorrect code references through tracing and updated calls to restore correct behavior.</p>
                 <p className="meta">Tech: Java</p>
-                <p><a href="https://github.com/Kaushik22864/AP" target="_blank">Repository</a></p>
+                <p><a href="https://github.com/Kaushik22864/AP" target="_blank" rel="noopener noreferrer">Repository</a></p>
+              </article>
+
+              <article className="project">
+                <h3>OptiScan — OCT Eye Disease Detector</h3>
+                <p>Capstone AI web application that diagnoses diseases from uploaded OCT eye images and displays results and result graphs. Owned the front-end design and implementation, including image upload, an admin user-management dashboard, and a doctor disease-trend dashboard.</p>
+                <p className="meta">Tech: FastAPI, Python, MERN Stack, Postman, Figma</p>
+                <p><a href="https://github.com/Kaushik22864/CapstoneV2" target="_blank" rel="noopener noreferrer">Repository</a></p>
+              </article>
+
+              <article className="project">
+                <h3>Rainfall Dashboard — Nepal Monsoon Rainfall Analysis</h3>
+                <p>Interactive Tableau dashboard analysing CHIRPS satellite rainfall data for Nepal from January 2024 to September 2026 against the 1989–2018 average. Includes national KPI cards, province maps, district rankings, seasonal comparisons, monthly trends, and district drill-down.</p>
+                <p className="meta">Tech: Tableau (parameters, calculated fields, LOD expressions, maps)</p>
+              </article>
+
+              <article className="project">
+                <h3>Food Price Overview — Nepal Food Price Dashboards</h3>
+                <p>Four-dashboard Tableau project for Nepal food price data, covering records and markets, year-on-year change, commodity price rankings, categories, trends, monitoring alerts, and province/district comparisons.</p>
+                <p className="meta">Tech: Tableau (parameters, calculated fields, maps)</p>
               </article>
             </div>
           </div>
