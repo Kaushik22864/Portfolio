@@ -193,7 +193,19 @@ export default function App(){
                 </ul>
               </div>
             </div>
+
+            <div className="timeline">
+              <div className="item">
+                <h3>Data Analyst Intern - Hamrobazaar</h3>
+                <p className="meta">December 9 2026</p>
+                <ul>
+                  <li></li>
+                  <li></li>
+                </ul>
+              </div>
+            </div>
           </div>
+          
         </Section>
 
         <Section id="education">
@@ -229,7 +241,7 @@ export default function App(){
 
       <footer className="site-footer">
   <div className="wrap">
-    © {year} Kaushik Raj Joshi - Built with care • Designed for clarity
+    Kaushik Raj Joshi
   </div>
 </footer>
     </div>
